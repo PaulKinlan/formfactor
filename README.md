@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Historical Project — No Longer Maintained (Archiving)**
+>
+> **FormFactor** (`formfactor.js`) is a historical proof-of-concept library from 2011 for detecting device form factors (such as mobile, tablet, and TV) and dynamically loading form-factor-specific stylesheets, scripts, and callbacks. It is no longer actively maintained and is being archived for historical reference only.
+
+---
+
 FormFactor
 ==========
 
